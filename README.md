@@ -97,7 +97,7 @@ erDiagram
     }
 ```
 
-*All DAX measures are centralized in a dedicated `_Measures` table. Redundant dimension attributes within `v_trade_country` are hidden in Report View to maintain a single filtering path through `dim_year` and `dim_hs_map`.*
+*All calculated measures are centralized in a dedicated `_Measures` table. Redundant dimension attributes within `v_trade_country` are hidden in Report View to maintain a single filtering path through `dim_year` and `dim_hs_map`.*
 
 ---
 
