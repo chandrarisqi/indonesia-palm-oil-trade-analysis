@@ -3,11 +3,15 @@
 Edit the CONFIG section below, then just run:  python data_input.py
 Tables are dropped and recreated, so re-running will not duplicate rows.
 """
+import os
 import re
 from pathlib import Path
-import os
+
+from dotenv import load_dotenv
 import pandas as pd
 import pymysql
+
+load_dotenv()
 
 DB_HOST = os.getenv("MYSQL_HOST", "localhost")
 DB_PORT = int(os.getenv("MYSQL_PORT", "3306"))
