@@ -1,0 +1,64 @@
+{
+  "name": "Palm Oil Dark",
+  "dataColors": ["#2A78D6", "#EB6834", "#2FB58A", "#7B61D9", "#F2B84B", "#8A94A6"],
+  "background": "#1B222C",
+  "foreground": "#E6EAF0",
+  "tableAccent": "#2A78D6",
+  "textClasses": {
+    "label": { "color": "#C9D1DB", "fontFace": "Segoe UI" },
+    "callout": { "color": "#FFFFFF", "fontFace": "Segoe UI Semibold" },
+    "title": { "color": "#E6EAF0", "fontFace": "Segoe UI Semibold" },
+    "header": { "color": "#E6EAF0", "fontFace": "Segoe UI Semibold" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0F141A" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0F141A" } } }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#1B222C" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2B3440" } }, "radius": 6 }],
+        "title": [{ "fontColor": { "solid": { "color": "#E6EAF0" } } }],
+        "subTitle": [{ "fontColor": { "solid": { "color": "#9AA5B4" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#C9D1DB" } } }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#C9D1DB" } }, "gridlineColor": { "solid": { "color": "#2B3440" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#C9D1DB" } } }],
+        "labels": [{ "color": { "solid": { "color": "#E6EAF0" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "show": false }],
+        "items": [
+          {
+            "$id": "default",
+            "background": { "solid": { "color": "#1B222C" } },
+            "fontColor": { "solid": { "color": "#C9D1DB" } },
+            "outline": "FrameOnly",
+            "outlineColor": { "solid": { "color": "#2B3440" } }
+          },
+          {
+            "$id": "hover",
+            "background": { "solid": { "color": "#2B3440" } },
+            "fontColor": { "solid": { "color": "#FFFFFF" } }
+          },
+          {
+            "$id": "selected",
+            "background": { "solid": { "color": "#EB6834" } },
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "outlineColor": { "solid": { "color": "#EB6834" } }
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "label": [{ "color": { "solid": { "color": "#C9D1DB" } } }],
+        "value": [{ "color": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.env
+bak/
+chan_draft_1.pbix
+drivere/
+Untitled-*
+*.pbix.bak
+__pycache__/
+*.pyc
